@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Complete Guide to Flexbox — Interactive Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1>A Complete Guide to CSS Flexbox</h1>
+    <p>Interactive reference &amp; examples based on CSS-Tricks Flexbox Guide (DOC02)</p>
+  </header>
+
+  <main class="container">
+    <!-- Interactive Container Playground -->
+    <section class="card">
+      <h2>1. Flex Container Properties Playground</h2>
+      <div class="controls">
+        <label>
+          flex-direction
+          <select id="flexDirection">
+            <option value="row" selected>row</option>
+            <option value="row-reverse">row-reverse</option>
+            <option value="column">column</option>
+            <option value="column-reverse">column-reverse</option>
+          </select>
+        </label>
+        <label>
+          flex-wrap
+          <select id="flexWrap">
+            <option value="nowrap">nowrap</option>
+            <option value="wrap" selected>wrap</option>
+            <option value="wrap-reverse">wrap-reverse</option>
+          </select>
+        </label>
+        <label>
+          justify-content
+          <select id="justifyContent">
+            <option value="flex-start" selected>flex-start</option>
+            <option value="flex-end">flex-end</option>
+            <option value="center">center</option>
+            <option value="space-between">space-between</option>
+            <option value="space-around">space-around</option>
+            <option value="space-evenly">space-evenly</option>
+          </select>
+        </label>
+        <label>
+          align-items
+          <select id="alignItems">
+            <option value="stretch" selected>stretch</option>
+            <option value="flex-start">flex-start</option>
+            <option value="flex-end">flex-end</option>
+            <option value="center">center</option>
+            <option value="baseline">baseline</option>
+          </select>
+        </label>
+        <label>
+          align-content
+          <select id="alignContent">
+            <option value="normal" selected>normal</option>
+            <option value="flex-start">flex-start</option>
+            <option value="flex-end">flex-end</option>
+            <option value="center">center</option>
+            <option value="space-between">space-between</option>
+            <option value="space-around">space-around</option>
+            <option value="stretch">stretch</option>
+          </select>
+        </label>
+        <label>
+          gap (px)
+          <input id="gapValue" type="range" min="0" max="32" value="12" />
+          <span id="gapDisplay">12px</span>
+        </label>
+      </div>
+
+      <div id="playgroundContainer" class="flex-stage">
+        <div class="flex-box">Item 1</div>
+        <div class="flex-box tall">Item 2</div>
+        <div class="flex-box">Item 3</div>
+        <div class="flex-box">Item 4</div>
+        <div class="flex-box">Item 5</div>
+      </div>
+
+      <pre id="cssOutput" class="code-preview"></pre>
+    </section>
+
+    <!-- Flex Item Properties -->
+    <section class="card">
+      <h2>2. Flex Item Properties (order, flex-grow, flex-shrink, flex-basis, align-self)</h2>
+
+      <h3>order</h3>
+      <div class="demo-row">
+        <div class="flex-box" style="order: 3;">A (order: 3)</div>
+        <div class="flex-box" style="order: 1;">B (order: 1)</div>
+        <div class="flex-box" style="order: 2;">C (order: 2)</div>
+      </div>
+
+      <h3>flex-grow</h3>
+      <div class="demo-row">
+        <div class="flex-box" style="flex-grow: 1;">grow: 1</div>
+        <div class="flex-box" style="flex-grow: 2;">grow: 2</div>
+        <div class="flex-box" style="flex-grow: 1;">grow: 1</div>
+      </div>
+
+      <h3>align-self</h3>
+      <div class="demo-row tall-row">
+        <div class="flex-box" style="align-self: flex-start;">flex-start</div>
+        <div class="flex-box" style="align-self: center;">center</div>
+        <div class="flex-box" style="align-self: flex-end;">flex-end</div>
+        <div class="flex-box" style="align-self: stretch;">stretch</div>
+      </div>
+    </section>
+
+    <!-- Classic Patterns -->
+    <section class="card">
+      <h2>3. Practical Flexbox Layout Patterns</h2>
+
+      <h3>Responsive Navigation Bar</h3>
+      <nav class="flex-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <h3>Perfect Centering (margin: auto)</h3>
+      <div class="center-parent">
+        <div class="center-child">Centered</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="playground.js"></script>
+</body>
+</html>
